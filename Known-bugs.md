@@ -1,1 +1,1 @@
-Jobs don't work yet.
+Music does not stop playing after compilation.
